@@ -1,1 +1,9 @@
-Hamy-domain.json
+{
+  "owner": {
+    "username": "Prodhamy",
+    "email": "lol.nz@gay.net"
+  },
+  "records": {
+    "URL": "https://en.wikipedia.org/wiki/LOL"
+  }
+}
